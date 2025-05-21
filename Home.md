@@ -36,3 +36,61 @@ Welcome to the classdevops wiki!
 
 [Pipeline-Script-for-Linux](https://github.com/ksarkar-devops/classdevops/wiki/Pipeline-Script-for-Linux)
 
+[Pipeline-Script-for-Windows](https://github.com/ksarkar-devops/DevOps-Class-Documentation/wiki/Pipeline-Script-for-Windows)
+
+# Java project installation in Jenkins server
+1.	Manage Jenkins > Plugins > Available Plugins > Serach ‘Maven’ > Install ‘Maven Integration’
+2.	Manage Jenkins > Tools > Maven installations > Add Maven > Type a project name and save
+
+# Docker Installation
+> apt-get update
+
+> curl -fsSL https://get.docker.com -o get-docker.sh
+
+> sh get-docker.sh
+
+### To access jenkins to run sudo commands
+> nano /etc/sudoers
+
+>jenkins ALL=(ALL) NOPASSWD: ALL
+
+Ctrl+o > save
+Ctrl+x > exit
+
+# Maven project CI create
+(same as normal project creation)
+
+### In post-step of configure, add post-build step and add below commands
+> cd /var/lib/jenkins/workspace/<project-name>
+
+> sudo docker build -t <image-name> .
+
+> sudo docker images
+
+> sudo docker rmi <image-name>
+
+# Docker image customization
+### nginx project customization in docker
+1.	Install docker
+2.	https://hub.docker.com/_/nginx
+> docker pull nginx
+
+> docker run -p 80:80 nginx
+3.	Open public ip of the server.
+
+### Custom project customization in docker
+1.	Fork and clone this repo: https://github.com/devclass1/classwebsite
+2.	Build docker image
+3.	docker run -p 80:80 <image-name>
+
+# Azure Container Registry (ACR)
+1. Create a container registry.
+2. Enable ‘admin’ in access keys.
+> docker login <acr-server>
+
+> docker tag <image-name> <acr-server>/<repo-name>:<tag>
+
+> docker push <acr-server>/<repo-name>:<tag>
+3. Check in repo in ACR.
+
+
