@@ -3,11 +3,11 @@ Welcome to the classdevops wiki!
 # Git and GitHub
 ![image](https://github.com/user-attachments/assets/7a5e5299-089f-4f85-9fb1-33fb42584ad1)
 
-### Jenkins server setup in Linux:
+### Jenkins server setup in Linux
 ![image](https://github.com/user-attachments/assets/0941df4e-55d7-435c-b0aa-f1163505257a)
 ![image](https://github.com/user-attachments/assets/945f9dde-cf3f-4c73-81cd-d47134c16d9d)
 
-### Jenkins server setup in Windows:
+### Jenkins server setup in Windows
 1. Install IIS
 1. Windows firewall off
 3.	Install Java 17
