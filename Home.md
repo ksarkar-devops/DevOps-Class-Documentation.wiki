@@ -55,6 +55,7 @@ Welcome to the classdevops wiki!
 >jenkins ALL=(ALL) NOPASSWD: ALL
 
 Ctrl+o > save
+
 Ctrl+x > exit
 
 # Maven project CI create
