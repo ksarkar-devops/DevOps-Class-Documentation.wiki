@@ -91,7 +91,7 @@ Ctrl+x > exit
 
 > docker tag <image-name> <acr-server>/<repo-name>:<tag>
 
-> docker push <acr-server>/<repo-name>:<tag>
+> docker push [acr-server]/<repo-name>:<tag>
 3. Check in repo in ACR.
 
 
