@@ -82,16 +82,20 @@ Ctrl+x > exit
 ### Custom project customization in docker
 1.	Fork and clone this repo: https://github.com/devclass1/classwebsite
 2.	Build docker image
-3.	docker run -p 80:80 [image-name]
+3.	
+
+> docker run -p 80:80 [image-name]
 
 # Azure Container Registry (ACR)
 1. Create a container registry.
 2. Enable ‘admin’ in access keys.
+3.
+
 > docker login [acr-server]
 
 > docker tag [image-name] [acr-server]/[repo-name]:[tag]
 
 > docker push [acr-server]/[repo-name]:[tag]
-3. Check in repo in ACR.
+4. Check in repo in ACR.
 
 
