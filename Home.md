@@ -17,14 +17,14 @@ Welcome to the classdevops wiki!
 7.	Setup Jenkins with vm’s public ip
 8.	Manage jenins > Tool > Git. Set proper path for git.exe
 9.	In azure portal, create inbound network rule for port 8080
-10.	Open <public ip>:8080 on outside
+10.	Open [public ip]:8080 on outside
 
 # Automated build configuration
 1.	Create new item > proj1
 2.	Go to proj1 > Configure > Triggers > Check “GitHub hook trigger for GITScm polling”
 3.	Go to github web
 4.	Settings > Webhooks > add webhook
-5.	Payload URL > http://<jenkins-server-ip>:8080/github-webhook/
+5.	Payload URL > http://[jenkins-server-ip]:8080/github-webhook/
 6.	Push new files in git
 7.	There should be an auto build in Jenkins
 
@@ -62,13 +62,13 @@ Ctrl+x > exit
 (same as normal project creation)
 
 ### In post-step of configure, add post-build step and add below commands
-> cd /var/lib/jenkins/workspace/<project-name>
+> cd /var/lib/jenkins/workspace/[project-name]
 
-> sudo docker build -t <image-name> .
+> sudo docker build -t [image-name] .
 
 > sudo docker images
 
-> sudo docker rmi <image-name>
+> sudo docker rmi [image-name]
 
 # Docker image customization
 ### nginx project customization in docker
@@ -82,16 +82,16 @@ Ctrl+x > exit
 ### Custom project customization in docker
 1.	Fork and clone this repo: https://github.com/devclass1/classwebsite
 2.	Build docker image
-3.	docker run -p 80:80 <image-name>
+3.	docker run -p 80:80 [image-name]
 
 # Azure Container Registry (ACR)
 1. Create a container registry.
 2. Enable ‘admin’ in access keys.
-> docker login <acr-server>
+> docker login [acr-server]
 
-> docker tag <image-name> <acr-server>/<repo-name>:<tag>
+> docker tag [image-name] [acr-server]/[repo-name]:[tag]
 
-> docker push [acr-server]/<repo-name>:<tag>
+> docker push [acr-server]/[repo-name]:[tag]
 3. Check in repo in ACR.
 
 
