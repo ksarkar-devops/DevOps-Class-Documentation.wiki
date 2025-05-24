@@ -98,4 +98,28 @@ Ctrl+x > exit
 > docker push [acr-server]/[repo-name]:[tag]
 4. Check in repo in ACR.
 
+# AKS
+
+### Create AKS cluster
+1. change node
+1. select any one availability zone
+1. select d2s_v4
+1. update and create
+
+Connect to aks-cluster
+
+kubectl get nodes
+
+nano nginx.yml
+
+replace image name as container image name, 1-19 lines, paste, save, exit
+
+kubectl apply -f nginx.yml
+
+output will be deployment container name
+
+kubectl get pods
+
+kubectl describe [deployment-container-name]
+
 
