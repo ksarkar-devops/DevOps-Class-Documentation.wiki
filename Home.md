@@ -112,6 +112,8 @@ kubectl get nodes
 
 nano nginx.yml
 
+
+
 replace image name as container image name, 1-19 lines, paste, save, exit
 
 kubectl apply -f nginx.yml
