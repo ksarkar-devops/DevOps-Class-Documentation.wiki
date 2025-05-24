@@ -100,28 +100,35 @@ Ctrl+x > exit
 
 # AKS
 
+## Deploy image from container registry to AKS cluster
+
 ### Create AKS cluster
-1. change node
-1. select any one availability zone
-1. select d2s_v4
-1. update and create
+1. Change node
+1. Select any one availability zone
+1. Select d2s series
+1. Node number: 1-2
+1. Update and create
 
-Connect to aks-cluster
+### Deployment
+1. Connect to aks-cluster through shell
+1. Check nodes:
 
-kubectl get nodes
+> kubectl get nodes
 
-nano nginx.yml
+3. Create deployment script yml file: [nginx-Image-Deployment-Script](/ksarkar-devops/DevOps-Class-Documentation/blob/main/nginx.yml) (1-19 lines)
 
+> nano nginx.yml
 
+4. Deploy:
 
-replace image name as container image name, 1-19 lines, paste, save, exit
+> kubectl apply -f nginx.yml
 
-kubectl apply -f nginx.yml
+5. The output will be the deployment container name
 
-output will be deployment container name
+6. Check pods:
 
-kubectl get pods
+> kubectl get pods
 
-kubectl describe [deployment-container-name]
+7. Check the description of the deployment:
 
-
+> kubectl describe [deployment-container-name]
