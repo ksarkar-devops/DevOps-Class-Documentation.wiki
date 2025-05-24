@@ -34,9 +34,9 @@ Welcome to the classdevops wiki!
 3.	Build
 4.	In stages, there will be stages with steps
 
-[Pipeline-Script-for-Linux](https://github.com/ksarkar-devops/classdevops/wiki/Pipeline-Script-for-Linux)
+[Pipeline-Script-for-Linux](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Linux.js)
 
-[Pipeline-Script-for-Windows](https://github.com/ksarkar-devops/DevOps-Class-Documentation/wiki/Pipeline-Script-for-Windows)
+[Pipeline-Script-for-Windows](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Windows.js)
 
 # Java project installation in Jenkins server
 1.	Manage Jenkins > Plugins > Available Plugins > Serach ‘Maven’ > Install ‘Maven Integration’
