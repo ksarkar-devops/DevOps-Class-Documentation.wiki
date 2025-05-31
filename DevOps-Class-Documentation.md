@@ -139,7 +139,7 @@ Ctrl+x > exit
 
 [Terraform Github sample repo](https://github.com/devclass1/terraform-azure-devops-class/)
 
-## LAB:
+## LAB
 
 Create 2 VPC HO (172.16.0.0/16) and Branch (172.20.0.0).
 
