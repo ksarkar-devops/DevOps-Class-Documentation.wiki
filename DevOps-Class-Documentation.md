@@ -147,3 +147,4 @@ Create one subnet in each network as HO_subnet (172.16.10.0/24) and Branch_subne
 
 Create peering between two networks.
 
+[ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-1.tf)
