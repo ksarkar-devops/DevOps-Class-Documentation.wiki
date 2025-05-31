@@ -132,3 +132,8 @@ Ctrl+x > exit
 7. Check the description of the deployment:
 
 > kubectl describe [deployment-container-name]
+
+# Terraform
+
+[Terraform Tutorial for Beginners](https://azuretraining.in/terraform-tutorial-for-beginners/)
+
