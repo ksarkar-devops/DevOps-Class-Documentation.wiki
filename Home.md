@@ -139,7 +139,7 @@ Ctrl+x > exit
 
 [Terraform Github sample repo](https://github.com/devclass1/terraform-azure-devops-class/)
 
-## LAB
+## LAB 1 - VNet Creation & Peering
 
 Create 2 VPC HO (172.16.0.0/16) and Branch (172.20.0.0).
 
@@ -148,3 +148,19 @@ Create one subnet in each network as HO_subnet (172.16.10.0/24) and Branch_subne
 Create peering between two networks.
 
 [ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-1.tf)
+
+## Lab 2 - VM Creation
+
+[ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-2-vm-creation.tf)
+
+## Lab 3 - Combine Lab 1 & 2
+
+Create 2 VPC HO (172.16.0.0/16) and Branch (172.20.0.0).
+
+Create one subnet in each network as HO_subnet (172.16.10.0/24) and Branch_subnet (172.20.10.0/24).
+
+Create peering between two networks.
+
+Create 1 VM under each VNet. Try to ssh with one VM's private id inside one VM.
+
+[ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-3.tf)
