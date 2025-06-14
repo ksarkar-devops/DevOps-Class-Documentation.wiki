@@ -167,4 +167,12 @@ Create 1 VM under each VNet. Try to ssh with one VM's private id inside one VM.
 
 [ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-3.tf)
 
-## Lab 4 - Create a storage account and a blob container, and make that container public
+## Lab 4
+
+Create a storage account and a blob container, and make that container public.
+
+Create a file share.
+
+Create a static website.
+
+[ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-4.tf)
