@@ -179,3 +179,6 @@ Create a static website.
 
 # Azure DevOps
 
+```
+kubectl get svc
+```
