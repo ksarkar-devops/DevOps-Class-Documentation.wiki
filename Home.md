@@ -182,3 +182,8 @@ Create a static website.
 ```
 kubectl get svc
 ```
+### Create a web app
+
+![image](https://github.com/user-attachments/assets/481fba5d-1def-4186-8cfd-aab285318556)
+
+https://github.com/ksarkar-devops/dotnetapp-ks
