@@ -189,10 +189,12 @@ kubectl get svc
 https://github.com/ksarkar-devops/dotnetapp-ks
 
 # Deploy through azure devops release pipeline in server hosted application
+### Manual Deployment and hosting
 * Create a windows vm
 * Install IIS with .Net Framework 3.5 feature
 * Install [dotnet hosting 9](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer)
 * Install dot net sdk 9
 * Clone or paste .net application in D drive folder
-* publish with dotnet publish --configuration Release
-*
+* publish with `dotnet publish --configuration Release`
+* copy the release contents (`wwwroot` folder and outside contents) and paste it in `web2` folder.
+* Host `web2` in IIS
