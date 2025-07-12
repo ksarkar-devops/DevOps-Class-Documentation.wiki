@@ -191,4 +191,8 @@ https://github.com/ksarkar-devops/dotnetapp-ks
 # Deploy through azure devops release pipeline in server hosted application
 * Create a windows vm
 * Install IIS with .Net Framework 3.5 feature
-* Install [dotnet sdk 9](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer)
+* Install [dotnet hosting 9](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer)
+* Install dot net sdk 9
+* Clone or paste .net application in D drive folder
+* publish with dotnet publish --configuration Release
+*
