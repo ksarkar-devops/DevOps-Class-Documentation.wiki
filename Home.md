@@ -187,3 +187,8 @@ kubectl get svc
 ![image](https://github.com/user-attachments/assets/481fba5d-1def-4186-8cfd-aab285318556)
 
 https://github.com/ksarkar-devops/dotnetapp-ks
+
+# Deploy through azure devops release pipeline in server hosted application
+* Create a windows vm
+* Install IIS with .Net Framework 3.5 feature
+* Install [dotnet sdk 9](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer)
