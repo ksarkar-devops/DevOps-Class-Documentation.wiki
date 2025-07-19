@@ -198,3 +198,10 @@ https://github.com/ksarkar-devops/dotnetapp-ks
 * publish with `dotnet publish --configuration Release`
 * copy the release contents (`wwwroot` folder and outside contents) and paste it in `web2` folder.
 * Host `web2` in IIS
+
+### Auto deployment through pipeline
+* Create a deployment group
+* Copy the script and paste in server's win powershell in admin mode
+* press enter all the time 
+* Now the agent is added
+* 
