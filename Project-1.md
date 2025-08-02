@@ -33,9 +33,9 @@
       ```
       cat /var/lib/jenkins/secrets/initialAdminPassword
       ```
-7. SSH into your Jenkins agent machine
+7. Add Jenkins User to docker Group
       ```
-      sudo usermod -aG docker jenkins
+      sudo usermod -aG docker ksarkar
       ```
 8. Restart Jenkins
       ```
