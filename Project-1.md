@@ -22,11 +22,27 @@
       sudo apt update
       sudo apt install maven -y
       ```
-4. Open 8080 port
-5. Get password
+4. Install Docker in server
       ```
-      cat [dir]
+      apt-get update
+      curl -fsSL https://get.docker.com -o get-docker.sh
+      sh get-docker.sh
+      ```
+5. SSH into your Jenkins agent machine
+      ```
+      sudo usermod -aG docker jenkins
+      ```
+6. Restart Jenkins
+      ```
+      sudo systemctl restart jenkins
+      ```
+7. Open 8080 port
+8. Get password
+      ```
+      cat /var/lib/jenkins/secrets/initialAdminPassword
       ```
 
 ### 2. Setup pipeline project in Jenkins
 1. Pipeline script: [pipeline script for project 1.js](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/pipeline%20script%20for%20project%201.js)
+2. Jenkins Project Name: `DeployJavaProject`
+3. ACR server name: `ksarkar23987`
