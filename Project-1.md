@@ -30,7 +30,7 @@
       ```
 5. SSH into your Jenkins agent machine
       ```
-      sudo usermod -aG docker jenkins
+      sudo usermod -aG docker ksarkar
       ```
 6. Restart Jenkins
       ```
