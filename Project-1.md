@@ -28,18 +28,18 @@
       curl -fsSL https://get.docker.com -o get-docker.sh
       sh get-docker.sh
       ```
-5. SSH into your Jenkins agent machine
-      ```
-      sudo usermod -aG docker ksarkar
-      ```
-6. Restart Jenkins
-      ```
-      sudo systemctl restart jenkins
-      ```
-7. Open 8080 port
-8. Get password
+5. Open 8080 port
+6. Get password
       ```
       cat /var/lib/jenkins/secrets/initialAdminPassword
+      ```
+7. SSH into your Jenkins agent machine
+      ```
+      sudo usermod -aG docker jenkins
+      ```
+8. Restart Jenkins
+      ```
+      sudo systemctl restart jenkins
       ```
 
 ### 2. Setup pipeline project in Jenkins
