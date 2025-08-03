@@ -33,7 +33,7 @@
       ```
       cat /var/lib/jenkins/secrets/initialAdminPassword
       ```
-7. Add Jenkins User to docker Group
+7. Add Jenkins to docker Group
       ```
       sudo usermod -aG docker jenkins
       ```
