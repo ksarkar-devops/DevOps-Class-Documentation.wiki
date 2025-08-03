@@ -28,18 +28,18 @@
       curl -fsSL https://get.docker.com -o get-docker.sh
       sh get-docker.sh
       ```
-5. Open 8080 port
-6. Get password
-      ```
-      cat /var/lib/jenkins/secrets/initialAdminPassword
-      ```
-7. Add Jenkins to docker Group
+5. Add Jenkins to docker Group
       ```
       sudo usermod -aG docker jenkins
       ```
-8. Restart Jenkins
+6. Restart Jenkins
       ```
       sudo systemctl restart jenkins
+      ```
+7. Open 8080 port
+8. Get password
+      ```
+      cat /var/lib/jenkins/secrets/initialAdminPassword
       ```
 
 ### 2. Setup pipeline project in Jenkins
