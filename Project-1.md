@@ -35,7 +35,7 @@
       ```
 7. Add Jenkins User to docker Group
       ```
-      sudo usermod -aG docker ksarkar
+      sudo usermod -aG docker jenkins
       ```
 8. Restart Jenkins
       ```
