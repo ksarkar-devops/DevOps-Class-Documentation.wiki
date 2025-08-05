@@ -43,11 +43,11 @@ Welcome to the classdevops wiki!
 2.	Manage Jenkins > Tools > Maven installations > Add Maven > Type a project name and save
 
 # Docker Installation
-```
-apt-get update
-curl -fsSL https://get.docker.com -o get-docker.sh
-sh get-docker.sh
-```
+  ```
+  apt-get update
+  curl -fsSL https://get.docker.com -o get-docker.sh
+  sh get-docker.sh
+  ```
 
 ### To access jenkins to run sudo commands
 ```
