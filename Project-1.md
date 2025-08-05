@@ -48,7 +48,7 @@
 3. Id = `acr-login`
 4. Add username and password from ACR admin credentials
 
-### 2. Set up a pipeline project in Jenkins
+### 3. Set up a pipeline project in Jenkins
 1. Pipeline script: [pipeline script for project 1.js](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/pipeline%20script%20for%20project%201.js)
 2. Github project URL: `https://github.com/ksarkar-devops/spring-boot-hello-world.git`
 2. Jenkins Project Name: `DeployJavaProject`
