@@ -74,10 +74,10 @@ sudo docker rmi [image-name]
 ### nginx project customization in docker
 1.	Install docker
 2.	https://hub.docker.com/_/nginx
-```
-docker pull nginx
-docker run -p 80:80 nginx
-```
+  ```
+  docker pull nginx
+  docker run -p 80:80 nginx
+  ```
 3.	Open public ip of the server.
 
 ### Custom project customization in docker
