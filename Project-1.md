@@ -42,7 +42,13 @@
       cat /var/lib/jenkins/secrets/initialAdminPassword
       ```
 
-### 2. Setup pipeline project in Jenkins
+### 2. Username and Password create for Docker login to ACR
+1. Go to `Manage Jenkins` > `Credentials` > `System` > `Global credentials (unrestricted)`
+2. Add credentials
+3. Id = `acr-login`
+4. Add username and password from ACR admin credentials
+
+### 2. Set up a pipeline project in Jenkins
 1. Pipeline script: [pipeline script for project 1.js](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/pipeline%20script%20for%20project%201.js)
 2. Github project URL: `https://github.com/ksarkar-devops/spring-boot-hello-world.git`
 2. Jenkins Project Name: `DeployJavaProject`
