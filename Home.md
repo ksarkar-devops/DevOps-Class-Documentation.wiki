@@ -74,29 +74,29 @@ sudo docker rmi [image-name]
 ### nginx project customization in docker
 1.	Install docker
 2.	https://hub.docker.com/_/nginx
-  ```
-  docker pull nginx
-  docker run -p 80:80 nginx
-  ```
+      ```
+      docker pull nginx
+      docker run -p 80:80 nginx
+      ```
 3.	Open public ip of the server.
 
 ### Custom project customization in docker
 1.	Fork and clone this repo: https://github.com/devclass1/classwebsite
 2.	Build docker image
-3.	
-```
-docker run -p 80:80 [image-name]
-```
+3.	Run docker
+      ```
+      docker run -p 80:80 [image-name]
+      ```
 
 # Azure Container Registry (ACR)
 1. Create a container registry.
 2. Enable ‘admin’ in access keys.
-3.
-```
-docker login [acr-server]
-docker tag [image-name] [acr-server]/[repo-name]:[tag]
-docker push [acr-server]/[repo-name]:[tag]
-```
+3. Push to docker
+      ```
+      docker login [acr-server]
+      docker tag [image-name] [acr-server]/[repo-name]:[tag]
+      docker push [acr-server]/[repo-name]:[tag]
+      ```
 4. Check in repo in ACR.
 
 # AKS
@@ -113,28 +113,28 @@ docker push [acr-server]/[repo-name]:[tag]
 ### Deployment
 1. Connect to aks-cluster through shell
 1. Check nodes:
-```
-kubectl get nodes
-```
+      ```
+      kubectl get nodes
+      ```
 
 3. Create deployment script yml file: [nginx-Image-Deployment-Script](/ksarkar-devops/DevOps-Class-Documentation/blob/main/nginx.yml) (1-19 lines)
-```
-nano nginx.yml
-```
+      ```
+      nano nginx.yml
+      ```
 4. Deploy:
-```
-kubectl apply -f nginx.yml
-```
+      ```
+      kubectl apply -f nginx.yml
+      ```
 5. The output will be the deployment container name
 
 6. Check pods:
-```
-kubectl get pods
-```
+      ```
+      kubectl get pods
+      ```
 7. Check the description of the deployment:
-```
-kubectl describe [deployment-container-name]
-```
+      ```
+      kubectl describe [deployment-container-name]
+      ```
 # Terraform
 
 [Terraform Tutorial for Beginners](https://azuretraining.in/terraform-tutorial-for-beginners/)
