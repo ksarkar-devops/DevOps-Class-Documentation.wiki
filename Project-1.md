@@ -53,3 +53,21 @@
 2. Github project URL: `https://github.com/ksarkar-devops/spring-boot-hello-world.git`
 2. Jenkins Project Name: `DeployJavaProject`
 3. ACR server name: `ksarkar23987`
+
+### 4. AKS
+1. Install `Azure CLI` in the server
+      ```
+      curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+      ```
+2. Install `kubectl` in the server
+      ```
+      sudo apt-get update
+      sudo apt-get install -y apt-transport-https ca-certificates curl
+      sudo curl -fsSL https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+      echo "deb https://apt.kubernetes.io/ kubernetes-xenial main" | \
+        sudo tee /etc/apt/sources.list.d/kubernetes.list
+      sudo apt-get update
+      sudo apt-get install -y kubectl
+      ```
+3. Create `Managed Identity` for the Jenkins server
+4. Add the `Managed Identity` in `Access Control` of AKS Cluster as `Azure Kubernetes Service Cluster User Role`
