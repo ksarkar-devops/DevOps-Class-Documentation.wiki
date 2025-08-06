@@ -34,9 +34,9 @@ Welcome to the classdevops wiki!
 3.	Build
 4.	In stages, there will be stages with steps
 
-[Pipeline-Script-for-Linux](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Linux.js)
+[Pipeline-Script-for-Linux](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Linux.groovy)
 
-[Pipeline-Script-for-Windows](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Windows.js)
+[Pipeline-Script-for-Windows](/ksarkar-devops/DevOps-Class-Documentation/blob/main/Pipeline%20Script%20for%20Windows.groovy)
 
 # Java project installation in Jenkins server
 1.	Manage Jenkins > Plugins > Available Plugins > Serach ‘Maven’ > Install ‘Maven Integration’
@@ -62,7 +62,7 @@ Ctrl+x > exit
 # Maven project CI create
 (same as normal project creation)
 
-### In post-step of configure, add post-build step and add below commands
+### In the post-step of configure, add a post-build step and add below commands
 ```
 cd /var/lib/jenkins/workspace/[project-name]
 sudo docker build -t [image-name] .
@@ -81,7 +81,7 @@ sudo docker rmi [image-name]
 3.	Open public ip of the server.
 
 ### Custom project customization in docker
-1.	Fork and clone this repo: https://github.com/devclass1/classwebsite
+1.	Fork and clone this repo: `https://github.com/devclass1/classwebsite`
 2.	Build docker image
 3.	Run docker
       ```
@@ -90,14 +90,14 @@ sudo docker rmi [image-name]
 
 # Azure Container Registry (ACR)
 1. Create a container registry.
-2. Enable ‘admin’ in access keys.
+2. Enable `admin` in access keys.
 3. Push to docker
       ```
       docker login [acr-server]
       docker tag [image-name] [acr-server]/[repo-name]:[tag]
       docker push [acr-server]/[repo-name]:[tag]
       ```
-4. Check in repo in ACR.
+4. Check in the repo in ACR.
 
 # AKS
 
@@ -111,7 +111,7 @@ sudo docker rmi [image-name]
 1. Update and create
 
 ### Deployment
-1. Connect to aks-cluster through shell
+1. Connect to the aks-cluster through the shell
 1. Check nodes:
       ```
       kubectl get nodes
@@ -163,7 +163,7 @@ Create one subnet in each network as HO_subnet (172.16.10.0/24) and Branch_subne
 
 Create peering between two networks.
 
-Create 1 VM under each VNet. Try to ssh with one VM's private id inside one VM.
+Create 1 VM under each VNet. Try to SSH with one VM's private id inside one VM.
 
 [ANSWER](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/terraform-lab-3.tf)
 
@@ -188,20 +188,19 @@ kubectl get svc
 
 https://github.com/ksarkar-devops/dotnetapp-ks
 
-# Deploy through azure devops release pipeline in server hosted application
-### Manual Deployment and hosting
-* Create a windows vm
-* Install IIS with .Net Framework 3.5 feature
+# Deploy through Azure DevOps release pipeline in server hosted application
+### Manual Deployment and Hosting
+* Create a Windows VM
+* Install IIS with the .NET Framework 3.5 feature
 * Install [dotnet hosting 9](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer)
-* Install dot net sdk 9
-* Clone or paste .net application in D drive folder
+* Install .NET SDK 9
+* Clone or paste .net application in the D drive folder
 * publish with `dotnet publish --configuration Release`
-* copy the release contents (`wwwroot` folder and outside contents) and paste it in `web2` folder.
+* Copy the release contents (`wwwroot` folder and outside contents) and paste it in `web2` folder.
 * Host `web2` in IIS
 
 ### Auto deployment through pipeline
 * Create a deployment group
-* Copy the script and paste in server's win powershell in admin mode
-* press enter all the time 
+* Copy the script and paste in the server's Windows PowerShell in admin mode
+* Press Enter all the time 
 * Now the agent is added
-* 
