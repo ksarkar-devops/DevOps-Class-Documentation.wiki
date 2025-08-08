@@ -55,7 +55,7 @@
 3. ACR server name: `ksarkar23987`
 4. AKS name: `kube-cluster`
 
-### 4. AKS
+### 4. AKS Setup
 1. Install `Azure CLI` in the server
       ```
       curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
