@@ -53,6 +53,7 @@
 2. Github project URL: `https://github.com/ksarkar-devops/spring-boot-hello-world.git`
 2. Jenkins Project Name: `DeployJavaProject`
 3. ACR server name: `ksarkar23987`
+4. AKS name: `kube-cluster`
 
 ### 4. AKS
 1. Install `Azure CLI` in the server
@@ -68,14 +69,15 @@
       ```
 3. Create `Managed Identity` for the Jenkins server
 4. Add the `Managed Identity` in `Access Control` of AKS Cluster as `Azure Kubernetes Service Cluster User Role`
-5. Attach ACR to AKS for `ACRPull` request
+5. Run `az login`
+6. Attach ACR to AKS for `ACRPull` request
       ```
       az aks update \
         --name kube-cluster \
         --resource-group rg \
         --attach-acr ksarkar23987
       ```
-6. Delete pod, if deployment is unsuccessful
+7. Delete pod, if deployment is unsuccessful
       ```
       kubectl delete pods -l app=java-app -n default
       ```
