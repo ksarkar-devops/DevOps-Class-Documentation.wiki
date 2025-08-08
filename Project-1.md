@@ -61,13 +61,10 @@
       ```
 2. Install `kubectl` in the server
       ```
-      sudo apt-get update
-      sudo apt-get install -y apt-transport-https ca-certificates curl
-      sudo curl -fsSL https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
-      echo "deb https://apt.kubernetes.io/ kubernetes-xenial main" | \
-        sudo tee /etc/apt/sources.list.d/kubernetes.list
-      sudo apt-get update
-      sudo apt-get install -y kubectl
+      curl -LO "https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+      chmod +x kubectl
+      sudo mv kubectl /usr/local/bin/
+      kubectl version --client
       ```
 3. Create `Managed Identity` for the Jenkins server
 4. Add the `Managed Identity` in `Access Control` of AKS Cluster as `Azure Kubernetes Service Cluster User Role`
