@@ -84,3 +84,15 @@
 
 > [!TIP]
 > If you want to use `yml` script for AKS deployment, here is the Jenkins pipeline file: [pipeline script for project 1 with yml deployment script.groovy](https://github.com/ksarkar-devops/DevOps-Class-Documentation/blob/main/pipeline%20script%20for%20project%201%20with%20yml%20deployment%20script.groovy) and deployment script: [AKSDeployment.yml](https://github.com/ksarkar-devops/spring-boot-hello-world/blob/main/AKSDeployment.yml)
+
+> [!TIP]
+> `ACR Login` step can be done by the following step, with `AcrPush` permission of the Jenkins server to be added to the ACR:
+      
+      
+      stage('ACR Login') {
+            steps {
+				sh 'az login --identity'
+				sh 'az acr login --name ${ACR_NAME}'
+            }
+        }
+      
