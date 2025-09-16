@@ -94,3 +94,9 @@ resource "aws_instance" "example" {
   instance_type = "t2.micro"
 }
 ```
+
+
+terraform-hello/  
+├── [main.tf](./main.tf)  
+├── [variables.tf](./variables.tf)  
+└── [outputs.tf](./outputs.tf)
