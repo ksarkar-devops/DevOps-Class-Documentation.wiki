@@ -1,4 +1,6 @@
-# [Class Repo](https://github.com/devclass1/aws-terraform)
+# [Class Repo (AZ)](https://github.com/devclass1/azure-terraform-class)
+
+# [Class Repo (AWS)](https://github.com/devclass1/aws-terraform)
 
 # [Introduction to Terraform - From Zero to IaC](https://github.com/user-attachments/files/22309159/Module.1_.Introduction.to.Terraform.-.From.Zero.to.IaC.pdf)
 
