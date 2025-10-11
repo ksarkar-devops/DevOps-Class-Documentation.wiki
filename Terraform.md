@@ -4,4 +4,6 @@
 
 # [Introduction to Terraform - From Zero to IaC](https://github.com/user-attachments/files/22309159/Module.1_.Introduction.to.Terraform.-.From.Zero.to.IaC.pdf)
 
+# [Terraform AWS - Initial Configuration](https://github.com/ksarkar-devops/DevOps-Class-Documentation/wiki/Terraform-AWS-%E2%80%90-Initial-Configuration)
+
 # [Terraform State Management for Azure](https://github.com/ksarkar-devops/DevOps-Class-Documentation/wiki/Terraform-State-Management-for-Azure)
