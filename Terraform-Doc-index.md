@@ -1,7 +1,7 @@
 # Commands
 * ### `terraform import` : [Import existing resources](https://developer.hashicorp.com/terraform/cli/import/usage)
-* ### `terraform init` : [terraform init command](https://developer.hashicorp.com/terraform/cli/commands/init)
-* ### `terraform taint` : [terraform taint command](https://developer.hashicorp.com/terraform/cli/commands/taint)
+* ### `terraform init` : [initializes a working directory](https://developer.hashicorp.com/terraform/cli/commands/init)
+* ### `terraform taint` : [marks specified objects in the Terraform state as tainted](https://developer.hashicorp.com/terraform/cli/commands/taint)
 * ### `terraform force-unlock` : [Manually unlock the state](https://developer.hashicorp.com/terraform/cli/commands/force-unlock)
 * ### `terraform state rm` : [removes the binding](https://developer.hashicorp.com/terraform/cli/commands/state/rm)
 * ### `terraform plan` : [terraform plan](https://developer.hashicorp.com/terraform/cli/commands/plan)
