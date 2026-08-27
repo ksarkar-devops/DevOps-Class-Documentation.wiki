@@ -1,0 +1,12 @@
+* [AZ 400 - pipeline script for linux.txt](https://github.com/user-attachments/files/31523808/AZ.400.-.pipeline.script.for.linux.txt)
+* [AZ 400 - pipeline script for windows.txt](https://github.com/user-attachments/files/31523810/AZ.400.-.pipeline.script.for.windows.txt)
+* [GIT (1).pdf](https://github.com/user-attachments/files/31523834/GIT.1.pdf)
+* [Azure.docx](https://github.com/user-attachments/files/31523839/Azure.docx)
+* [AZ cert roadmap.txt](https://github.com/user-attachments/files/31523892/AZ.cert.roadmap.txt)
+* [AZURE ROADMAPS AZ-104.xlsx](https://github.com/user-attachments/files/31523895/AZURE.ROADMAPS.AZ-104.xlsx)
+* [AZ cert roadmap.xlsx](https://github.com/user-attachments/files/31523896/AZ.cert.roadmap.xlsx)
+* [AZ cert roadmap.pdf](https://github.com/user-attachments/files/31523898/AZ.cert.roadmap.pdf)
+* [DevOps-QA (1).pdf](https://github.com/user-attachments/files/31523944/DevOps-QA.1.pdf)
+* [DevOps-QA.pdf](https://github.com/user-attachments/files/31523945/DevOps-QA.pdf)
+* [1.Azure DevOps Fundamentals (10 Topics).pdf](https://github.com/user-attachments/files/31523946/1.Azure.DevOps.Fundamentals.10.Topics.pdf)
+
