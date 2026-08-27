@@ -1,4 +1,30 @@
 ```
+%LOCALAPPDATA%\Packages\MSTeams_8wekyb3d8bbwe
+%LOCALAPPDATA%\Google\Chrome\User Data\Default\Service Worker\CacheStorage
+%USERPROFILE%\AppData\Local\Microsoft\Team Foundation
+%USERPROFILE%\AppData\Local\Microsoft\VisualStudio\
+%USERPROFILE%\AppData\Local\Microsoft\VisualStudio
+%USERPROFILE%\AppData\Local\Microsoft\VSCommon
+%USERPROFILE%\AppData\Local\Temp
+%LOCALAPPDATA%\npm-cache\_logs
+%appdata%\Microsoft\Teams\Cache
+%USERPROFILE%
+C:\Program Files (x86)\Microsoft SDKs\Azure\Storage Emulator\
+%appdata%\Microsoft\Teams
+%appdata%
+C:\Users\KSARKAR\AppData\Local\Google\Chrome\User Data\Default\Service Worker\CacheStorage
+C:\Users\KSARKAR\AppData\Local\Google\Chrome\User Data\Default\Service Worker\CacheStorage
+%USERPROFILE%\AppData\Local\Packages\MSTeams_8wekyb3d8bbwe
+%appdata%\npm-cache
+C:\Users\KSARKAR\AppData\Roaming\npm-cache\
+C:\Users\KSARKAR\AppData\Roaming\npm-cache\_logs\2024-02-06T17_03_47_876Z-debug.log
+C:\Users\KSARKAR\AppData\Local\.IdentityService
+C:\Users\KSARKAR\AppData\Local\npm-cache\_logs
+```
+
+***
+
+```
 login:	ssh ksarkar@132.220.218.4 
 drive:	df -hT
 create text file :	echo "text2" > text2.txt
