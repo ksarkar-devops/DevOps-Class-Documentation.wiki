@@ -44,3 +44,23 @@ az vm open-port --resource-group $resourceGroup --name $vmName --port 3389
 
 ***
 
+```
+git clone --mirror https://volvocargroup1.visualstudio.com/Personal%20Products/_git/company-communicator
+cd company-communicator.git
+
+git remote set-url origin https://github.com/volvo-cars/Alerts-Creator.git
+git push --mirror
+```
+
+***
+
+```
+az aks update \
+  --name kube-cluster \
+  --resource-group rg \
+  --attach-acr ksarkar23987  
+  
+kubectl delete pods -l app=java-app -n default
+```
+
+***
